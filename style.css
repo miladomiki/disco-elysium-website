@@ -1,0 +1,68 @@
+body{
+    background-image: url("https://i.pinimg.com/originals/a6/4b/8a/a64b8ab99d2f0bef4ba4860f9385c51a.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#layout{
+ min-height: 100vh;
+ background-color: rgba(9, 41, 37, 0.356);
+ margin-top: 100px;
+
+}
+
+#table1
+{
+height: 600px;
+
+}
+#table1 .row .col
+{
+    height: 250px;
+    transition:transform 1s;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 10px;
+}
+#table1 .row .col:hover
+{
+transform: scale(1.22);
+box-shadow:5px 10px 18px black;
+}
+#img1
+{
+    background-image: url("https://3dnews.ru/assets/external/illustrations/2020/11/05/1024629/02.jpg");
+}
+#img2
+{
+    background-image: url("2.webp");
+}
+#img3
+{
+    background-image: url("https://s31092.pcdn.co/wp-content/uploads/2019/12/Disco-Elysium-GOTY-Josh-Harmon-1320x743.jpg");
+}
+#img4
+{
+    background-image: url("2.jpg");
+}
+#detec{
+    display: flex;
+    justify-content: center;
+}
+#urdetective{
+    margin-top: -30px;
+}
+#texxt{
+    font-size: 30px;
+}
+.font-weight-bold
+{
+    font-weight: 500;
+}
+hr{
+    height: 5px; border: 0px solid #D6D6D6; border-top-width: 1px;
+}
+#nav{
+  background-color: #293f47;
+}
